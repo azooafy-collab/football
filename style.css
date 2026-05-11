@@ -1,0 +1,103 @@
+/* تنسيق جسم الصفحة */
+body {
+    background-color: white;
+    font-family: 'Tahoma', 'Verdana', 'sans-serif';
+}
+
+p {
+    color: #111111;
+}
+
+/* القسم الرئيسي */
+.main {
+    overflow: auto;
+    text-align: center;
+    background-color: #f5f5f5;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+/* قائمة التنقل */
+.menu ul {
+    text-align: center;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    text-decoration: none;
+}
+
+.menu li {
+    display: inline-block;
+    text-align: center;
+}
+
+.menu li a {
+    display: inline-block;
+    height: auto;
+    width: 150px;
+    color: #333333;
+    background-color: #f5f5f5;
+    padding: 10px;
+    margin: 4px;
+    text-align: center;
+    font-size: 18px;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 4px;
+}
+
+.menu li a:hover {
+    background-color: #d6d599; /* اللون المطلوب عند تمرير الماوس */
+}
+
+/* قسم الصور */
+.photos {
+    overflow: auto;
+    padding-top: 20px;
+    padding-bottom: 40px;
+    text-align: center;
+    background-color: #F0EDE4;
+}
+
+.photos img {
+    border-style: solid;
+    border-width: 2px;
+    border-color: #426c35; /* اللون الأخضر المحدد في الكود */
+    border-radius: 6px;
+    margin: 2px;
+    object-fit: cover;
+    object-position: top;
+}
+
+/* قسم التذييل */
+.footer {
+    overflow: auto;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    text-align: center;
+    background-color: #777777;
+}
+
+.footer p {
+    color: #f5f5f5;
+}
+
+.footer ul {
+    text-align: center;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+.footer li {
+    display: inline-block;
+}
+
+.footer li a {
+    display: inline-block;
+    color: #333333;
+    background-color: #f5f5f5;
+    padding: 10px;
+    margin: 4px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 4px;
+}
